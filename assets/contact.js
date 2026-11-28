@@ -6,7 +6,7 @@ document.querySelectorAll("a[data-mail]").forEach(function (a) {
   a.addEventListener("click", function (e) {
     e.preventDefault();
     var address = rev(parts[0]) + "@" + rev(parts[1]);
-    var subject = a.getAttribute("data-subject") || "Simple Sip";
+    var subject = a.getAttribute("data-subject") || "Simple Sips";
     window.location.href = "mai" + "lto:" + address + "?subject=" + encodeURIComponent(subject);
   });
   a.setAttribute("href", "#email");

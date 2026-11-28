@@ -1,6 +1,6 @@
-# Simple Sip website
+# Simple Sips website
 
-Static site for the Simple Sip iPhone app, served by GitHub Pages at
+Static site for the Simple Sips iPhone app, served by GitHub Pages at
 https://markchang.net/simplesip/
 
 - `/` landing page
